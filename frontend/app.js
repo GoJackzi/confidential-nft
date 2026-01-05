@@ -26,7 +26,7 @@ const CONFIG = {
     contractAddress: "0xFbfa0670eF083C88953Cb25fd229B7d85829C943", // Deployed on Sepolia
     chainId: 11155111, // Sepolia
     chainName: "Sepolia",
-    rpcUrl: "https://eth-sepolia.g.alchemy.com/v2/RSaO0kH_yHZrcI8-GfcF4YOT3t4bSDpQ",
+    rpcUrl: "https://ethereum-sepolia-rpc.publicnode.com", // Public RPC
     explorerUrl: "https://sepolia.etherscan.io",
     mintPrice: "0.01"
 };
